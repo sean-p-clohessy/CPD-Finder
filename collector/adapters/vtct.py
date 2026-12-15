@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import re
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from collector.adapters.base import Adapter, soup
 from collector.models import Opportunity, clean, deduplicate
@@ -38,6 +38,9 @@ class VtctAdapter(Adapter):
             for listing in listing_pages
             for link in soup(listing).select('a.blog-posts__post[href*="/event/"]')
         }
+        if not event_urls and page.select_one("#searchResults") is not None:
+            return self._collect_public_feed(source_url, session)
+
         results = []
         for url in sorted(event_urls):
             response = session.get(url, headers=self.request_headers, timeout=(10, 25))
@@ -46,6 +49,48 @@ class VtctAdapter(Adapter):
             if item:
                 results.append(item)
         return deduplicate(results)
+
+    def _collect_public_feed(self, source_url: str, session) -> list[Opportunity]:
+        # The current public catalogue renders cards client-side. WordPress
+        # exposes the same event detail markup in its read-only public REST API.
+        endpoint = "https://www.vtctskills.org.uk/wp-json/wp/v2/event"
+        headers = {**self.request_headers, "Accept": "application/json"}
+        expected = None
+        seen = set()
+        results = []
+        for page_number in range(1, 21):
+            response = session.get(
+                endpoint, headers=headers, timeout=(10, 25),
+                params={"per_page": 100, "page": page_number, "orderby": "id",
+                        "order": "asc", "_fields": "id,link,content"},
+            )
+            response.raise_for_status()
+            records = response.json()
+            pages = int(response.headers["X-WP-TotalPages"])
+            total = int(response.headers["X-WP-Total"])
+            if not isinstance(records, list) or not 1 <= pages <= 20 or len(records) != min(100, total - 100 * (page_number - 1)):
+                raise ValueError("Unexpected VTCT event feed pagination")
+            if expected is None:
+                expected = (pages, total)
+            elif expected != (pages, total):
+                raise ValueError("VTCT event feed changed during pagination")
+            for record in records:
+                event_url = record["link"]
+                parts = urlsplit(event_url)
+                if (parts.scheme != "https" or parts.hostname != "www.vtctskills.org.uk"
+                        or not parts.path.startswith("/event/") or record["id"] in seen):
+                    raise ValueError("Unexpected VTCT event feed record")
+                seen.add(record["id"])
+                if record["content"].get("protected"):
+                    continue
+                item = self._extract_event(record["content"]["rendered"], source_url, event_url)
+                if item and item.startDate:
+                    results.append(item)
+            if page_number == pages:
+                if len(seen) != total:
+                    raise ValueError("VTCT event feed count did not match its reported total")
+                return deduplicate(results)
+        raise ValueError("VTCT event feed exceeded its page limit")
 
     def extract(self, html: str, source_url: str) -> list[Opportunity]:
         """Listing pages need their child pages, so extraction is performed in collect."""
