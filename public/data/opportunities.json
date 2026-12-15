@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T22:57:22Z",
+  "generatedAt": "2026-12-15T00:05:05Z",
   "opportunities": [
     {
       "title": "Specialist Status in Special Educational Needs & Disabilities (SSSEND)",
@@ -23,7 +23,7 @@
         "Professional Recognition",
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_6d5fd4b725a5cbb9"
     },
     {
@@ -44,32 +44,8 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_232e0d38db197553"
-    },
-    {
-      "title": "Erasmus+ Leaders Briefing",
-      "provider": "ETF",
-      "url": "https://etfoundation.co.uk/events-and-community/erasmusplus-leaders-briefing",
-      "sourceUrl": "https://etfoundation.co.uk/events-and-community",
-      "type": "Online",
-      "description": "The FE and skills sector is facing significant challenges, from workforce development and recruitment pressures to improving outcomes for learners and responding to changing employer needs. Across Europe, providers are tackling many of these same issues in innovative ways. This o",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "startTime": "12:30",
-      "endTime": "14:00",
-      "delivery": "Online",
-      "location": "",
-      "cost": "Unknown",
-      "isFree": null,
-      "isSelfPaced": false,
-      "linkType": "direct",
-      "tags": [
-        "Leadership",
-        "Leadership and Management"
-      ],
-      "lastSeen": "2026-12-14T22:57:35Z",
-      "id": "opp_d03e82b517673f50"
     },
     {
       "title": "How to Migrate from BTEC Leadership Through Sport to Pearson Skills for Life and Work qualifications for 14-16 Learners in Wales",
@@ -91,7 +67,7 @@
       "tags": [
         "BTEC"
       ],
-      "lastSeen": "2026-12-14T22:57:26Z",
+      "lastSeen": "2026-12-15T00:05:13Z",
       "id": "opp_8c23680d35620015"
     },
     {
@@ -112,7 +88,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_47a26faec9e0dadb"
     },
     {
@@ -134,13 +110,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:52Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_570d04666ec755c9"
     },
     {
@@ -166,7 +140,7 @@
         "Functional Skills",
         "Functional skills"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_86409f114f85ea29"
     },
     {
@@ -189,7 +163,7 @@
       "tags": [
         "BTEC"
       ],
-      "lastSeen": "2026-12-14T22:57:27Z",
+      "lastSeen": "2026-12-15T00:05:14Z",
       "id": "opp_95895f9f2330912e"
     },
     {
@@ -213,7 +187,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_137b04d662bc6b7a"
     },
     {
@@ -237,7 +211,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_a9c53681b40dca9b"
     },
     {
@@ -259,13 +233,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:55Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_79c06695d5ffa832"
     },
     {
@@ -286,7 +258,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_768c7b0512ea40c9"
     },
     {
@@ -309,7 +281,7 @@
       "tags": [
         "BTEC"
       ],
-      "lastSeen": "2026-12-14T22:57:25Z",
+      "lastSeen": "2026-12-15T00:05:12Z",
       "id": "opp_d517f0a284a4c0e5"
     },
     {
@@ -331,13 +303,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:50Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_d126acf079b74ca8"
     },
     {
@@ -360,7 +330,7 @@
       "tags": [
         "Governance"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_afe8c379bbefb20d"
     },
     {
@@ -383,7 +353,7 @@
       "tags": [
         "BTEC"
       ],
-      "lastSeen": "2026-12-14T22:57:27Z",
+      "lastSeen": "2026-12-15T00:05:14Z",
       "id": "opp_2970e339c1d8b31f"
     },
     {
@@ -407,7 +377,7 @@
         "Members only",
         "Membership"
       ],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_c659c2f7dd70b3dd"
     },
     {
@@ -429,13 +399,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:56Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_10a0b4fdb03a6bb5"
     },
     {
@@ -443,7 +411,7 @@
       "provider": "VTCT Skills",
       "url": "https://us02web.zoom.us/webinar/register/WN_5xw7OluEQqqiJgoa1hqZ3g",
       "sourceUrl": "https://www.vtctskills.org.uk/media-centre/events",
-      "type": "Course",
+      "type": "Professional development",
       "description": "Please join us online for a qualification briefing for centres delivering the Level 1/2 Technical Award in the Study of Hair and Beauty (CO2A5).",
       "startDate": "2027-01-13",
       "endDate": null,
@@ -457,13 +425,10 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
-        "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:08Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_d2b2bafb513200d1"
     },
     {
@@ -484,14 +449,11 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:47Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_a9f5a3cd844dc2d9"
     },
     {
@@ -515,7 +477,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_70d240b1dd4792f4"
     },
     {
@@ -541,7 +503,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_0e7b59963c6ea638"
     },
     {
@@ -565,7 +527,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_f1ce578c681e3da4"
     },
     {
@@ -586,14 +548,11 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:46Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_ac934f27f2ed6b7f"
     },
     {
@@ -619,7 +578,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_2c978b0e57a4ea22"
     },
     {
@@ -642,7 +601,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_33cf421f8f988c70"
     },
     {
@@ -666,7 +625,7 @@
         "Automotive",
         "Vehicle technology"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_88df4250deaeeb12"
     },
     {
@@ -692,7 +651,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_67430ef15b96cab6"
     },
     {
@@ -716,7 +675,7 @@
         "Members only",
         "Membership"
       ],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_c9f669db8fd12dd4"
     },
     {
@@ -728,8 +687,8 @@
       "description": "Join the VTCT Skills Beauty Online Collective Connect. Learn. Be Inspired. Shape the Future of Beauty Education. Following the success of our previous Beauty Online Collectives, we’re excited to bring them back — with another inspiring programme of expert-led talks, industry insi",
       "startDate": "2027-01-20",
       "endDate": null,
-      "startTime": "15:00",
-      "endTime": null,
+      "startTime": "10:00",
+      "endTime": "11:00",
       "delivery": "Online",
       "location": "",
       "cost": "Unknown",
@@ -737,14 +696,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:00Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_a9c4cd48350ce967"
     },
     {
@@ -770,7 +727,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_5ba384c367e65b8d"
     },
     {
@@ -791,14 +748,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:06Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_439f45a25055e3d3"
     },
     {
@@ -824,7 +779,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_5875768c2fcc6c85"
     },
     {
@@ -847,7 +802,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_618897e2da2fe8c0"
     },
     {
@@ -871,7 +826,7 @@
         "Functional Skills",
         "Quality assurance"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_7121d611db6572a7"
     },
     {
@@ -897,7 +852,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_96f0e62fdb22e01b"
     },
     {
@@ -920,7 +875,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_fc52f03d7bed929a"
     },
     {
@@ -943,7 +898,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_ad6d49af3d0d9af9"
     },
     {
@@ -967,7 +922,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_b5e8404ec4fbd13a"
     },
     {
@@ -991,7 +946,7 @@
         "Functional Skills",
         "Quality assurance"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_39c2fed0b1d02814"
     },
     {
@@ -1012,7 +967,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_037d5dbdbd44e20e"
     },
     {
@@ -1036,7 +991,7 @@
         "Members only",
         "Membership"
       ],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_c3c24111b1e2e87e"
     },
     {
@@ -1057,14 +1012,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:48Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_0cecfea4f79be1a0"
     },
     {
@@ -1088,7 +1041,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_9b08d876574038f3"
     },
     {
@@ -1112,7 +1065,7 @@
         "Automotive",
         "Vehicle technology"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_9133d1c19aa19a3d"
     },
     {
@@ -1136,7 +1089,7 @@
         "Governance",
         "Leadership"
       ],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_f7ded59971f66aaf"
     },
     {
@@ -1160,7 +1113,7 @@
         "Functional Skills",
         "Quality assurance"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_3baaac57d6facdbf"
     },
     {
@@ -1181,14 +1134,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:02Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_e50e8ce3de0f02b2"
     },
     {
@@ -1211,7 +1162,7 @@
       "tags": [
         "Automotive"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_dd5d91081ee7411e"
     },
     {
@@ -1234,7 +1185,7 @@
       "tags": [
         "Governance"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_1d9861ada7403e77"
     },
     {
@@ -1257,7 +1208,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_be10c41b8d24f501"
     },
     {
@@ -1283,7 +1234,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_b31a6ca4207f75e6"
     },
     {
@@ -1307,7 +1258,7 @@
         "Automotive",
         "Leadership & teams"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_9cf1183c2b6590c6"
     },
     {
@@ -1329,13 +1280,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:53Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_8ad5c79f51dcff15"
     },
     {
@@ -1359,7 +1308,7 @@
         "Functional Skills",
         "Quality assurance"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_6333d67f69c675a3"
     },
     {
@@ -1382,7 +1331,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_70cfc86c4be3319a"
     },
     {
@@ -1406,7 +1355,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_e68f114c93f93109"
     },
     {
@@ -1432,7 +1381,7 @@
         "Networking",
         "Vehicle technology"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_6b24e13b7db6cee4"
     },
     {
@@ -1455,7 +1404,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_e75617db0e038d1c"
     },
     {
@@ -1478,7 +1427,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_4943c4501d4f7b03"
     },
     {
@@ -1499,14 +1448,11 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:46Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_5207f1c434780e01"
     },
     {
@@ -1528,13 +1474,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:57Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_2a2dd7e728c40da4"
     },
     {
@@ -1555,7 +1499,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_58ae4120a4a8847c"
     },
     {
@@ -1580,7 +1524,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_b64018812c4a05b6"
     },
     {
@@ -1601,14 +1545,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:03Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_f9b0135f9b535a7e"
     },
     {
@@ -1631,7 +1573,7 @@
       "tags": [
         "Access to HE"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_8235c4422d989560"
     },
     {
@@ -1654,7 +1596,7 @@
       "tags": [
         "Governance"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_a292531083d3968e"
     },
     {
@@ -1678,7 +1620,7 @@
         "Automotive",
         "Vehicle technology"
       ],
-      "lastSeen": "2026-12-14T22:58:06Z",
+      "lastSeen": "2026-12-15T00:05:59Z",
       "id": "opp_286845bb88057515"
     },
     {
@@ -1699,7 +1641,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_e7fed687566f0421"
     },
     {
@@ -1720,14 +1662,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:02Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_10de30b2f23a8caf"
     },
     {
@@ -1750,7 +1690,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_480f99f2e0398261"
     },
     {
@@ -1774,7 +1714,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_50fa1697403e48f3"
     },
     {
@@ -1795,14 +1735,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:07Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_f194ed27ab48e1e1"
     },
     {
@@ -1824,13 +1762,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:54Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_e4fa29e7b15d6e9c"
     },
     {
@@ -1853,7 +1789,7 @@
       "tags": [
         "SEND"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:25Z",
       "id": "opp_706b3df7820e0f6f"
     },
     {
@@ -1874,14 +1810,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:04Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_1d4593131ed11239"
     },
     {
@@ -1905,7 +1839,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_49bbf24b23a018b8"
     },
     {
@@ -1913,7 +1847,7 @@
       "provider": "VTCT Skills",
       "url": "https://us02web.zoom.us/webinar/register/WN_CAl8gHiPQCKkZeN0XxHudA",
       "sourceUrl": "https://www.vtctskills.org.uk/media-centre/events",
-      "type": "Course",
+      "type": "Professional development",
       "description": "Join us at the VTCT Skills Early Years Collective Online",
       "startDate": "2027-03-11",
       "endDate": null,
@@ -1926,14 +1860,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:04Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_091302bb4ba2daac"
     },
     {
@@ -1956,7 +1888,7 @@
       "tags": [
         "Quality assurance"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_a364ac23e4078938"
     },
     {
@@ -1979,7 +1911,7 @@
       "tags": [
         "Leadership"
       ],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_74843bcd282bd6d3"
     },
     {
@@ -2003,7 +1935,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_fa2bb23b88344dd9"
     },
     {
@@ -2024,14 +1956,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:00Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_26b7310b733a1a83"
     },
     {
@@ -2052,14 +1982,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:07Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_c7a0f1a4d43a96d2"
     },
     {
@@ -2082,7 +2010,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_ea94a26e386cdf40"
     },
     {
@@ -2104,13 +2032,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:58Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_e9a65f8463236472"
     },
     {
@@ -2134,7 +2060,7 @@
         "T Level Education and Childcare",
         "T Levels"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_238fdcb194db25b1"
     },
     {
@@ -2157,7 +2083,7 @@
       "tags": [
         "ESOL"
       ],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_3ca8932cca98e055"
     },
     {
@@ -2179,13 +2105,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:53Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_dc200518d19e1667"
     },
     {
@@ -2206,7 +2130,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_f067892854a2ef21"
     },
     {
@@ -2228,13 +2152,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:58Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_253f748f645a5b68"
     },
     {
@@ -2257,7 +2179,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_7ca4de8abc4fe45d"
     },
     {
@@ -2278,14 +2200,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:49Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_70f1104d17da2b88"
     },
     {
@@ -2306,7 +2226,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_5b0e6d4343033ab7"
     },
     {
@@ -2327,14 +2247,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:01Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_a17a87a01cfffa95"
     },
     {
@@ -2357,7 +2275,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_3ad34e7125790d62"
     },
     {
@@ -2380,7 +2298,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_795208f9c1c21b42"
     },
     {
@@ -2388,7 +2306,7 @@
       "provider": "VTCT Skills",
       "url": "https://us02web.zoom.us/webinar/register/WN_M5gVtwl7QTqhje2P-tsI2w",
       "sourceUrl": "https://www.vtctskills.org.uk/media-centre/events",
-      "type": "Course",
+      "type": "Professional development",
       "description": "Join us at the VTCT Skills Early Years Collective Online",
       "startDate": "2027-05-11",
       "endDate": null,
@@ -2401,14 +2319,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:05Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_2017a3ede31372df"
     },
     {
@@ -2431,7 +2347,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_8e845cac408ad1a1"
     },
     {
@@ -2455,7 +2371,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_21debc3351c09500"
     },
     {
@@ -2477,13 +2393,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:52Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_ff1b81a5ea1173ae"
     },
     {
@@ -2505,13 +2419,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:57Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_e1e3550938c9bd5b"
     },
     {
@@ -2534,7 +2446,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_fbf8ea0cdf135866"
     },
     {
@@ -2555,7 +2467,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:58:12Z",
+      "lastSeen": "2026-12-15T00:06:18Z",
       "id": "opp_8172b96fbc5e3f9c"
     },
     {
@@ -2578,7 +2490,7 @@
       "tags": [
         "Assessor training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_e80741f7c30d13a4"
     },
     {
@@ -2601,7 +2513,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_60706e147f767b5c"
     },
     {
@@ -2623,13 +2535,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:55Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_8e3959894d8faefa"
     },
     {
@@ -2651,13 +2561,11 @@
       "linkType": "direct",
       "tags": [
         "Assessment",
-        "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:51Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_00e9c0f53efeadc7"
     },
     {
@@ -2678,7 +2586,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_fb0df005268ee817"
     },
     {
@@ -2699,14 +2607,12 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [
-        "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:02:48Z",
+      "lastSeen": "2026-12-15T00:06:16Z",
       "id": "opp_356ba3b3fdc12656"
     },
     {
@@ -2729,7 +2635,7 @@
       "tags": [
         "IQA training"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_c752cda682295c48"
     },
     {
@@ -2753,7 +2659,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_412d2c6f3aff4d8e"
     },
     {
@@ -2777,7 +2683,7 @@
         "Support webinars",
         "V Certs"
       ],
-      "lastSeen": "2026-12-14T22:57:31Z",
+      "lastSeen": "2026-12-15T00:05:19Z",
       "id": "opp_ec9a65c3fe771a70"
     },
     {
@@ -2785,7 +2691,7 @@
       "provider": "VTCT Skills",
       "url": "https://us02web.zoom.us/webinar/register/WN_eb1CimPbSRKi_QfriE0fSw",
       "sourceUrl": "https://www.vtctskills.org.uk/media-centre/events",
-      "type": "Course",
+      "type": "Professional development",
       "description": "Join us at the VTCT Skills Early Years Collective Online",
       "startDate": "2027-07-19",
       "endDate": null,
@@ -2801,11 +2707,10 @@
         "Assessment",
         "Early Years",
         "Hair & Beauty",
-        "Logistics",
         "Networking",
         "Qualification delivery"
       ],
-      "lastSeen": "2026-12-13T20:03:05Z",
+      "lastSeen": "2026-12-15T00:06:17Z",
       "id": "opp_6dcfed1f9011329e"
     },
     {
@@ -2826,7 +2731,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_a456f439b6ba63da"
     },
     {
@@ -2847,7 +2752,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_0f27bd7c9af70e19"
     },
     {
@@ -2868,7 +2773,7 @@
       "isSelfPaced": false,
       "linkType": "direct",
       "tags": [],
-      "lastSeen": "2026-12-14T22:57:35Z",
+      "lastSeen": "2026-12-15T00:05:23Z",
       "id": "opp_4c444f53dcfaeb5e"
     },
     {
@@ -2892,7 +2797,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:43Z",
+      "lastSeen": "2026-12-15T00:05:32Z",
       "id": "opp_127a7bdad3452bed"
     },
     {
@@ -2916,7 +2821,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:45Z",
+      "lastSeen": "2026-12-15T00:05:36Z",
       "id": "opp_2db1ccaf6f5c6798"
     },
     {
@@ -2940,7 +2845,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_3b4053ccfbaf666e"
     },
     {
@@ -2964,7 +2869,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_04a25ec3a22d1055"
     },
     {
@@ -2988,7 +2893,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_0ee793b228874b11"
     },
     {
@@ -3012,7 +2917,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_b8af96ed78adfe1e"
     },
     {
@@ -3036,7 +2941,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:38Z",
+      "lastSeen": "2026-12-15T00:05:26Z",
       "id": "opp_a1ba8be34aedb0e3"
     },
     {
@@ -3060,7 +2965,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:37Z",
+      "lastSeen": "2026-12-15T00:05:26Z",
       "id": "opp_d708a02a7539e42d"
     },
     {
@@ -3084,7 +2989,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_2f4cfdea7f88c637"
     },
     {
@@ -3108,7 +3013,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:46Z",
+      "lastSeen": "2026-12-15T00:05:36Z",
       "id": "opp_c77cbc9b38789e00"
     },
     {
@@ -3132,7 +3037,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_0f8e90e37054e213"
     },
     {
@@ -3156,7 +3061,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:45Z",
+      "lastSeen": "2026-12-15T00:05:36Z",
       "id": "opp_1cfdbf6c85ec071a"
     },
     {
@@ -3180,7 +3085,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:43Z",
+      "lastSeen": "2026-12-15T00:05:32Z",
       "id": "opp_24dce69da7c20bad"
     },
     {
@@ -3204,7 +3109,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:44Z",
+      "lastSeen": "2026-12-15T00:05:34Z",
       "id": "opp_aa4cb1a064576060"
     },
     {
@@ -3228,7 +3133,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:52Z",
+      "lastSeen": "2026-12-15T00:05:43Z",
       "id": "opp_39e3d2cc9af06194"
     },
     {
@@ -3252,7 +3157,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_77fa0eb11409f817"
     },
     {
@@ -3276,7 +3181,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:39Z",
+      "lastSeen": "2026-12-15T00:05:27Z",
       "id": "opp_96b73cfa38bc663a"
     },
     {
@@ -3300,7 +3205,7 @@
         "AI, Digital and EdTech",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:59Z",
+      "lastSeen": "2026-12-15T00:05:51Z",
       "id": "opp_3b25f1792f725f45"
     },
     {
@@ -3324,7 +3229,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:52Z",
+      "lastSeen": "2026-12-15T00:05:44Z",
       "id": "opp_c468e7b81ac7fe99"
     },
     {
@@ -3348,7 +3253,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:39Z",
+      "lastSeen": "2026-12-15T00:05:27Z",
       "id": "opp_e7a35ea42947ae49"
     },
     {
@@ -3372,7 +3277,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:48Z",
+      "lastSeen": "2026-12-15T00:05:40Z",
       "id": "opp_8620fd4c4877907a"
     },
     {
@@ -3396,7 +3301,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:47Z",
+      "lastSeen": "2026-12-15T00:05:38Z",
       "id": "opp_0117a46026c2c166"
     },
     {
@@ -3420,7 +3325,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:52Z",
+      "lastSeen": "2026-12-15T00:05:43Z",
       "id": "opp_06e708915b3c0f1e"
     },
     {
@@ -3444,7 +3349,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:40Z",
+      "lastSeen": "2026-12-15T00:05:28Z",
       "id": "opp_5fbc3cc9d06e3564"
     },
     {
@@ -3468,7 +3373,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:40Z",
+      "lastSeen": "2026-12-15T00:05:29Z",
       "id": "opp_03c10612d6033372"
     },
     {
@@ -3492,7 +3397,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_90963af8e581768f"
     },
     {
@@ -3516,7 +3421,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:41Z",
+      "lastSeen": "2026-12-15T00:05:29Z",
       "id": "opp_34078888fcd7efca"
     },
     {
@@ -3540,7 +3445,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:40Z",
+      "lastSeen": "2026-12-15T00:05:28Z",
       "id": "opp_5e9df8916491644a"
     },
     {
@@ -3564,7 +3469,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_51bca6c757a8e746"
     },
     {
@@ -3588,7 +3493,7 @@
         "Inclusion",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:55Z",
+      "lastSeen": "2026-12-15T00:05:47Z",
       "id": "opp_b19a20e998501e8e"
     },
     {
@@ -3612,7 +3517,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:46Z",
+      "lastSeen": "2026-12-15T00:05:37Z",
       "id": "opp_44a02bb7c2ac8586"
     },
     {
@@ -3636,7 +3541,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_866a614925a46d4e"
     },
     {
@@ -3660,7 +3565,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:41Z",
+      "lastSeen": "2026-12-15T00:05:30Z",
       "id": "opp_8405f51f349b56ec"
     },
     {
@@ -3684,7 +3589,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:52Z",
+      "lastSeen": "2026-12-15T00:05:44Z",
       "id": "opp_9d1199efd2ebb385"
     },
     {
@@ -3708,7 +3613,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_07a217e73b93ad92"
     },
     {
@@ -3732,7 +3637,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_73c78bada2925d31"
     },
     {
@@ -3756,7 +3661,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_a409a9a25e48304b"
     },
     {
@@ -3780,7 +3685,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:45Z",
+      "lastSeen": "2026-12-15T00:05:35Z",
       "id": "opp_d1b0baf6eb8ce8fd"
     },
     {
@@ -3804,7 +3709,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:47Z",
+      "lastSeen": "2026-12-15T00:05:38Z",
       "id": "opp_8a755eab86d4ee57"
     },
     {
@@ -3828,7 +3733,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_581cb3abd04dd835"
     },
     {
@@ -3852,7 +3757,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:49Z",
+      "lastSeen": "2026-12-15T00:05:40Z",
       "id": "opp_7d91abb55e2599e6"
     },
     {
@@ -3876,7 +3781,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:45Z",
+      "lastSeen": "2026-12-15T00:05:35Z",
       "id": "opp_711bd102540c37ee"
     },
     {
@@ -3900,7 +3805,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_deb17c5f88a8437c"
     },
     {
@@ -3924,7 +3829,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:41Z",
+      "lastSeen": "2026-12-15T00:05:29Z",
       "id": "opp_84cd7a4408d48661"
     },
     {
@@ -3948,7 +3853,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_7fcf087ffe3a4e6f"
     },
     {
@@ -3972,7 +3877,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:51Z",
+      "lastSeen": "2026-12-15T00:05:42Z",
       "id": "opp_8db12b3a95f1bcff"
     },
     {
@@ -3996,7 +3901,7 @@
         "Self-paced",
         "Teaching Practice"
       ],
-      "lastSeen": "2026-12-14T22:58:01Z",
+      "lastSeen": "2026-12-15T00:05:53Z",
       "id": "opp_f64a867a67e3ed82"
     },
     {
@@ -4020,7 +3925,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:53Z",
+      "lastSeen": "2026-12-15T00:05:44Z",
       "id": "opp_3eb22569ab2ff82d"
     },
     {
@@ -4044,7 +3949,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:50Z",
+      "lastSeen": "2026-12-15T00:05:41Z",
       "id": "opp_6900f3a299d7b96a"
     },
     {
@@ -4068,7 +3973,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:47Z",
+      "lastSeen": "2026-12-15T00:05:38Z",
       "id": "opp_3b76906e7dbf5dfc"
     },
     {
@@ -4092,7 +3997,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:49Z",
+      "lastSeen": "2026-12-15T00:05:40Z",
       "id": "opp_faec2199d0bfe32a"
     },
     {
@@ -4116,7 +4021,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:46Z",
+      "lastSeen": "2026-12-15T00:05:37Z",
       "id": "opp_cb47a3462de88ba5"
     },
     {
@@ -4140,7 +4045,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:43Z",
+      "lastSeen": "2026-12-15T00:05:32Z",
       "id": "opp_9c86299c34c8f8f7"
     },
     {
@@ -4164,7 +4069,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:48Z",
+      "lastSeen": "2026-12-15T00:05:39Z",
       "id": "opp_2ab0ded5a8facd74"
     },
     {
@@ -4188,7 +4093,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:43Z",
+      "lastSeen": "2026-12-15T00:05:33Z",
       "id": "opp_78e089afd6e15cd5"
     },
     {
@@ -4212,7 +4117,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:42Z",
+      "lastSeen": "2026-12-15T00:05:31Z",
       "id": "opp_c8d903726f566238"
     },
     {
@@ -4236,7 +4141,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:42Z",
+      "lastSeen": "2026-12-15T00:05:31Z",
       "id": "opp_7afa1e481282fe19"
     },
     {
@@ -4260,7 +4165,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:44Z",
+      "lastSeen": "2026-12-15T00:05:34Z",
       "id": "opp_c04b88d165d6c4e4"
     },
     {
@@ -4284,7 +4189,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:44Z",
+      "lastSeen": "2026-12-15T00:05:34Z",
       "id": "opp_f234ff779b87dae8"
     },
     {
@@ -4308,7 +4213,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:51Z",
+      "lastSeen": "2026-12-15T00:05:42Z",
       "id": "opp_e1f9574d8e4943c4"
     },
     {
@@ -4332,7 +4237,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:51Z",
+      "lastSeen": "2026-12-15T00:05:43Z",
       "id": "opp_5a25612d05711ba0"
     },
     {
@@ -4356,7 +4261,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_e1fa630f2f310a70"
     },
     {
@@ -4380,7 +4285,7 @@
         "Apprenticeship",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:42Z",
+      "lastSeen": "2026-12-15T00:05:31Z",
       "id": "opp_c9ccccde686f30fb"
     },
     {
@@ -4404,7 +4309,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:49Z",
+      "lastSeen": "2026-12-15T00:05:41Z",
       "id": "opp_3e76300f227d3c18"
     },
     {
@@ -4428,7 +4333,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:48Z",
+      "lastSeen": "2026-12-15T00:05:39Z",
       "id": "opp_4b45e658ac8f9674"
     },
     {
@@ -4452,7 +4357,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:50Z",
+      "lastSeen": "2026-12-15T00:05:42Z",
       "id": "opp_b837453b6e60e7fe"
     },
     {
@@ -4476,7 +4381,7 @@
         "Governance",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:57:50Z",
+      "lastSeen": "2026-12-15T00:05:41Z",
       "id": "opp_4e477182c12c83e6"
     },
     {
@@ -4500,7 +4405,7 @@
         "Registration required",
         "Self-paced"
       ],
-      "lastSeen": "2026-12-14T22:58:09Z",
+      "lastSeen": "2026-12-15T00:06:01Z",
       "id": "opp_8fbb6609c424e101"
     }
   ],
@@ -4508,8 +4413,8 @@
     {
       "url": "https://qualifications.pearson.com/en/support/training-from-pearson-uk/live-training/btec.html",
       "provider": "Pearson",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 4,
       "status": "ok",
       "error": null,
@@ -4521,8 +4426,8 @@
     {
       "url": "https://www.ncfe.org.uk/technical-education/t-levels/provider-hub/events-webinars/",
       "provider": "NCFE",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 35,
       "status": "ok",
       "error": null,
@@ -4534,25 +4439,25 @@
     {
       "url": "https://etfoundation.co.uk/events-and-community/",
       "provider": "ETF",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
-      "count": 15,
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
+      "count": 14,
       "status": "ok",
       "error": null,
       "coverage": {
-        "listed": 15,
+        "listed": 14,
         "undatedExcluded": 0,
         "unavailableExcluded": 0,
         "invalidExcluded": 0,
-        "extracted": 15,
-        "published": 15
+        "extracted": 14,
+        "published": 14
       }
     },
     {
       "url": "https://etfoundation.co.uk/learning-library/",
       "provider": "ETF",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 62,
       "status": "ok",
       "error": null,
@@ -4568,8 +4473,8 @@
     {
       "url": "https://www.theimi.org.uk/industry-latest/events",
       "provider": "IMI",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 6,
       "status": "ok",
       "error": null,
@@ -4581,8 +4486,8 @@
     {
       "url": "https://www.nocn.org.uk/products/short-online-courses/",
       "provider": "NOCN",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 18,
       "status": "ok",
       "error": null,
@@ -4594,17 +4499,21 @@
     {
       "url": "https://www.vtctskills.org.uk/media-centre/events/",
       "provider": "VTCT Skills",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-13T20:02:00Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 34,
-      "status": "error",
-      "error": "No opportunities found; retained last-known-good data"
+      "status": "ok",
+      "error": null,
+      "coverage": {
+        "extracted": 281,
+        "published": 34
+      }
     },
     {
       "url": "https://www.ascentis.co.uk/events/",
       "provider": "Ascentis",
-      "lastAttempted": "2026-12-14T22:57:22Z",
-      "lastSuccessful": "2026-12-14T22:57:22Z",
+      "lastAttempted": "2026-12-15T00:05:05Z",
+      "lastSuccessful": "2026-12-15T00:05:05Z",
       "count": 10,
       "status": "ok",
       "error": null,
